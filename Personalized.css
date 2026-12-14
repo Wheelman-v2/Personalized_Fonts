@@ -2783,3 +2783,22 @@
     src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Personalized_Fonts@main/LYJ/Gyun_Myeongjo_Regular.woff2') format('woff2');
     font-display: swap;
 }
+
+@font-face {
+    font-family: 'dazelDS15'; /* 다젤DS15 */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Personalized_Fonts@main/JinYoon/dazelDS15.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'PixelKkwakchan13'; /* 픽셀꽉찬체13 */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Personalized_Fonts@main/JinYoon/PixelKkwakchan13.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'PixelWobbly'; /* 픽셀삐뚤체 */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Personalized_Fonts@main/JinYoon/PixelWobbly.woff2') format('woff2');
+    font-display: swap;
+}
+

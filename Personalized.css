@@ -2844,3 +2844,15 @@
     font-display: swap;
 }
 
+@font-face {
+    font-family: 'HumanCodingapple-Regular'; /* 휴먼코딩애플체 Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Personalized_Fonts@main/codingapple/HumanCodingapple-Regular.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'HumanCodingapple-Bold'; /* 휴먼코딩애플체 Bold */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Personalized_Fonts@main/codingapple/HumanCodingapple-Bold.woff2') format('woff2');
+    font-display: swap;
+}
+

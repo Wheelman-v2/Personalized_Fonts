@@ -2802,3 +2802,9 @@
     font-display: swap;
 }
 
+@font-face {
+    font-family: 'Damso-Regular'; /* 담소체 Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Personalized_Fonts@main/SJS/Damso-Regular.woff2') format('woff2');
+    font-display: swap;
+}
+

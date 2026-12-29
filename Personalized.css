@@ -2808,3 +2808,21 @@
     font-display: swap;
 }
 
+@font-face {
+    font-family: 'SeoulLayers-Regular'; /* 서울겹선 Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Personalized_Fonts@main/KKH/SeoulLayers-Regular.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'SeoulPleat-Regular'; /* 서울접힘 Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Personalized_Fonts@main/KKH/SeoulPleat-Regular.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'SeoulRipple-Regular'; /* 서울물결 Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Personalized_Fonts@main/KKH/SeoulRipple-Regular.woff2') format('woff2');
+    font-display: swap;
+}
+

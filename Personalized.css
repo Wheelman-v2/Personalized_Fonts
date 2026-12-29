@@ -2826,3 +2826,15 @@
     font-display: swap;
 }
 
+@font-face {
+    font-family: 'DdoriPencil-Regular'; /* 또리체 연필 Regular */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Personalized_Fonts@main/ddori/DdoriPencil-Regular.woff2') format('woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DdoriPencil-Bold'; /* 또리체 연필 Bold */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Personalized_Fonts@main/ddori/DdoriPencil-Bold.woff2') format('woff2');
+    font-display: swap;
+}
+
